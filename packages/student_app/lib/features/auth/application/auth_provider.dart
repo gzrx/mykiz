@@ -75,7 +75,7 @@ final Provider<MyKizApiClient> apiClientProvider = Provider<MyKizApiClient>((ref
   return MyKizApiClient(
     baseUrl: const String.fromEnvironment(
       'API_BASE_URL',
-      defaultValue: 'https://api.isaacfurqan.dev',
+      defaultValue: 'http://localhost:8080',
     ),
     onUnauthorized: () => handleUnauthorized(ref),
   );

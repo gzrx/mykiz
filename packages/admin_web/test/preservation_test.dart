@@ -8,16 +8,16 @@ import 'package:flutter_test/flutter_test.dart';
 
 void main() {
   group('Preservation — Student App API Unchanged', () {
-    test('student_app apiClientProvider baseUrl defaults to https://api.isaacfurqan.dev', () {
+    test('student_app apiClientProvider baseUrl defaults to http://localhost:8080', () {
       final source =
           File('../student_app/lib/features/auth/application/auth_provider.dart')
               .readAsStringSync();
 
       // ponytail: file-read avoids needing Riverpod container
       expect(
-        source.contains("defaultValue: 'https://api.isaacfurqan.dev'"),
+        source.contains("defaultValue: 'http://localhost:8080'"),
         isTrue,
-        reason: 'student_app baseUrl must default to https://api.isaacfurqan.dev',
+        reason: 'student_app baseUrl must default to http://localhost:8080',
       );
     });
   });
